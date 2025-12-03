@@ -1,0 +1,63 @@
+############################
+# Archivos del proyecto
+############################
+
+# Datasets y test sets grandes
+breastpathq/
+breastpathq-test/
+
+# Resultado de submission
+BreastPathQ_submission*
+submission*
+results/
+output/
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+env/
+venv/
+.venv/
+
+# Cachés de Jupyter
+.ipynb_checkpoints/
+
+# Archivos temporales
+*.tmp
+*.log
+*.swp
+*.swo
+
+############################
+# Machine Learning / DL
+############################
+# Pesos de modelos y checkpoints
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Archivos grandes de data
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.mat
+*.tfrecord
+
+############################
+# IDEs y Editor configs
+############################
+.vscode/
+.idea/
+
+############################
+# Sistemas
+############################
+.DS_Store
+Thumbs.db
